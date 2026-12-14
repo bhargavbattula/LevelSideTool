@@ -5,7 +5,7 @@ next to record forms.
 
 ## 1. Install the solution
 
-1. Download the latest managed solution zip from this repo, e.g. `LevelSideTools_1_0_0_8_managed.zip`.
+1. Download the latest managed solution zip from this repo, e.g. `LevelSideTools_1_0_0_9_managed.zip`.
 2. Go to [make.powerapps.com](https://make.powerapps.com) → your environment → **Solutions** → **Import solution**,
    pick the zip and finish the import.
 3. Publish all customizations if the import doesn't do it for you.
